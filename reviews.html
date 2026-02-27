@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Reviews | DriveDiff</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .star-rating {
+            font-size: 1.5rem;
+            cursor: pointer;
+            margin: 1rem 0;
+        }
+
+        .star {
+            color: #444;
+            transition: color 0.2s;
+        }
+
+        .review-content {
+            display: none;
+            margin-top: 1rem;
+            text-align: left;
+            border-top: 1px solid #444;
+            padding-top: 1rem;
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="compare.html">Compare</a></li>
+            <li><a href="reviews.html">Reviews</a></li>
+            <li><a href="top-cars.html">Top Cars</a></li>
+            <li><a href="news.html">News</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <section>
+            <h1 class="physics-element">Car Reviews</h1>
+            <div class="card-grid">
+                <div class="card physics-element">
+                    <h3>2026 Audi Q7</h3>
+                    <div class="star-rating" data-rating="0">
+                        <span class="star" data-value="1">★</span>
+                        <span class="star" data-value="2">★</span>
+                        <span class="star" data-value="3">★</span>
+                        <span class="star" data-value="4">★</span>
+                        <span class="star" data-value="5">★</span>
+                    </div>
+                    <p>A masterclass in luxury SUVs...</p>
+                    <button class="btn read-more">Read More</button>
+                    <div class="review-content">
+                        <p>The 2026 Audi Q7 continues to set the standard for premium family transportation. With its
+                            refined interior, cutting-edge technology, and smooth V6 engine, it offers a driving
+                            experience that few competitors can match. The build quality is exceptional, featuring
+                            soft-touch materials and a dual-screen infotainment system that is both intuitive and
+                            visually stunning.</p>
+                    </div>
+                </div>
+
+                <div class="card physics-element">
+                    <h3>Tesla Model S</h3>
+                    <div class="star-rating" data-rating="0">
+                        <span class="star" data-value="1">★</span>
+                        <span class="star" data-value="2">★</span>
+                        <span class="star" data-value="3">★</span>
+                        <span class="star" data-value="4">★</span>
+                        <span class="star" data-value="5">★</span>
+                    </div>
+                    <p>The electric pioneer still leads...</p>
+                    <button class="btn read-more">Read More</button>
+                    <div class="review-content">
+                        <p>Long range, incredible acceleration, and a minimalist design define the Model S. While many
+                            rivals have entered the space, Tesla's Supercharger network and software integration remain
+                            industry-leading. The Plaid edition remains a performance beast, capable of 0-60 in under 2
+                            seconds, while the standard Long Range model provides plenty of efficiency for daily
+                            commutes.</p>
+                    </div>
+                </div>
+
+                <div class="card physics-element">
+                    <h3>BMW X5</h3>
+                    <div class="star-rating" data-rating="0">
+                        <span class="star" data-value="1">★</span>
+                        <span class="star" data-value="2">★</span>
+                        <span class="star" data-value="3">★</span>
+                        <span class="star" data-value="4">★</span>
+                        <span class="star" data-value="5">★</span>
+                    </div>
+                    <p>Dynamic handling meets comfort...</p>
+                    <button class="btn read-more">Read More</button>
+                    <div class="review-content">
+                        <p>The X5 remains the driver's choice in the mid-size luxury SUV segment. Its chassis tuning
+                            provides a level of engagement rarely found in a vehicle of this size. The hybrid powertrain
+                            is particularly impressive, offering a significant electric-only range without compromising
+                            on the signature BMW driving dynamics.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 DriveDiff Compare. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

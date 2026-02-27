@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compare Cars | DriveDiff</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="compare.html">Compare</a></li>
+            <li><a href="reviews.html">Reviews</a></li>
+            <li><a href="top-cars.html">Top Cars</a></li>
+            <li><a href="news.html">News</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <section>
+            <h1 class="physics-element">Compare Cars</h1>
+            <div class="card physics-element" style="max-width: 600px; margin: 0 auto;">
+                <div style="display: flex; gap: 1rem; margin-bottom: 2rem;">
+                    <select id="car1">
+                        <option value="">Select Car 1</option>
+                        <option value="suv-1">Audi Q7</option>
+                        <option value="suv-2">BMW X5</option>
+                        <option value="sedan-1">Toyota Camry</option>
+                        <option value="sedan-2">Tesla Model S</option>
+                    </select>
+                    <select id="car2">
+                        <option value="">Select Car 2</option>
+                        <option value="suv-1">Audi Q7</option>
+                        <option value="suv-2">BMW X5</option>
+                        <option value="sedan-1">Toyota Camry</option>
+                        <option value="sedan-2">Tesla Model S</option>
+                    </select>
+                </div>
+                <button id="compare-btn" class="btn">Compare Now</button>
+            </div>
+
+            <table id="comparison-results" style="display: none;" class="physics-element">
+                <thead>
+                    <tr>
+                        <th>Feature</th>
+                        <th>Car 1</th>
+                        <th>Car 2</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr data-key="engine">
+                        <td>Engine</td>
+                        <td>-</td>
+                        <td>-</td>
+                    </tr>
+                    <tr data-key="hp">
+                        <td>Horsepower</td>
+                        <td>-</td>
+                        <td>-</td>
+                    </tr>
+                    <tr data-key="mileage">
+                        <td>Mileage</td>
+                        <td>-</td>
+                        <td>-</td>
+                    </tr>
+                    <tr data-key="price">
+                        <td>Price</td>
+                        <td>-</td>
+                        <td>-</td>
+                    </tr>
+                    <tr data-key="fuel">
+                        <td>Fuel Type</td>
+                        <td>-</td>
+                        <td>-</td>
+                    </tr>
+                    <tr data-key="trans">
+                        <td>Transmission</td>
+                        <td>-</td>
+                        <td>-</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 DriveDiff Compare. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
